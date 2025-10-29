@@ -1,0 +1,898 @@
+state,district,year,crop,season,area,production
+Tamil Nadu,Vellore,1997 - 1998,Arhar/Tur,Whole Year,"9,822.00","3,930.00"
+Tamil Nadu,Vellore,1997 - 1998,Bajra,Whole Year,"1,511.00","2,080.00"
+Tamil Nadu,Vellore,1997 - 1998,Banana,Kharif,"4,121.00","1,37,719.00"
+Tamil Nadu,Vellore,1997 - 1998,Banana,Whole Year,"8,661.00","3,09,930.00"
+Tamil Nadu,Vellore,1997 - 1998,Cashewnut,Whole Year,22,20
+Tamil Nadu,Vellore,1997 - 1998,Castor seed,Whole Year,198,70
+Tamil Nadu,Vellore,1997 - 1998,Coriander,Whole Year,37,10
+Tamil Nadu,Vellore,1997 - 1998,Cotton(lint),Whole Year,"10,385.00",2148.8
+Tamil Nadu,Vellore,1997 - 1998,Dry chillies,Whole Year,405,30.6
+Tamil Nadu,Vellore,1997 - 1998,Gram,Whole Year,53,3.4
+Tamil Nadu,Vellore,1997 - 1998,Groundnut,Whole Year,"62,236.00",18660.9
+Tamil Nadu,Vellore,1997 - 1998,Horse-gram,Kharif,"3,234.00",144.5
+Tamil Nadu,Vellore,1997 - 1998,Jowar,Whole Year,"8,963.00",1365.1
+Tamil Nadu,Vellore,1997 - 1998,Maize,Whole Year,242,68
+Tamil Nadu,Vellore,1997 - 1998,Moong(Green Gram),Whole Year,452,27.2
+Tamil Nadu,Vellore,1997 - 1998,Onion,Kharif,17,23.29
+Tamil Nadu,Vellore,1997 - 1998,Onion,Whole Year,93,120.7
+Tamil Nadu,Vellore,1997 - 1998,Pulses total,Whole Year,"15,858.00",952
+Tamil Nadu,Vellore,1997 - 1998,Ragi,Whole Year,"5,956.00",2101.2
+Tamil Nadu,Vellore,1997 - 1998,Rapeseed &Mustard,Whole Year,23,1.7
+Tamil Nadu,Vellore,1997 - 1998,Rice,Whole Year,"71,607.00",40274.7
+Tamil Nadu,Vellore,1997 - 1998,Sesamum,Kharif,666,76.5
+Tamil Nadu,Vellore,1997 - 1998,Small millets,Kharif,"4,649.00",693.6
+Tamil Nadu,Vellore,1997 - 1998,Small millets,Whole Year,"1,710.00",18.7
+Tamil Nadu,Vellore,1997 - 1998,Sugarcane,Whole Year,"29,072.00",3751730
+Tamil Nadu,Vellore,1997 - 1998,Sunflower,Whole Year,254,39.1
+Tamil Nadu,Vellore,1997 - 1998,Sweet potato,Whole Year,11,27.2
+Tamil Nadu,Vellore,1997 - 1998,Tapioca,Whole Year,46,294.1
+Tamil Nadu,Vellore,1997 - 1998,Total foodgrain,Whole Year,"1,08,786.00",45808.2
+Tamil Nadu,Vellore,1997 - 1998,Turmeric,Whole Year,331,341.7
+Tamil Nadu,Vellore,1997 - 1998,Urad,Whole Year,727,57.8
+Tamil Nadu,Vellore,1998 - 1999,Arhar/Tur,Kharif,"19,504.00",3156.56
+Tamil Nadu,Vellore,1998 - 1999,Bajra,Kharif,"4,077.00",1236.41
+Tamil Nadu,Vellore,1998 - 1999,Banana,Whole Year,"4,888.00",29735.04
+Tamil Nadu,Vellore,1998 - 1999,Castor seed,Whole Year,"1,505.00",187.17
+Tamil Nadu,Vellore,1998 - 1999,Coriander,Whole Year,42,2.04
+Tamil Nadu,Vellore,1998 - 1999,Cotton(lint),Kharif,"7,210.00",1328.04
+Tamil Nadu,Vellore,1998 - 1999,Dry chillies,Whole Year,360,26.35
+Tamil Nadu,Vellore,1998 - 1999,Groundnut,Kharif,"81,520.00",26481.92
+Tamil Nadu,Vellore,1998 - 1999,Horse-gram,Kharif,"4,646.00",395.76
+Tamil Nadu,Vellore,1998 - 1999,Jowar,Kharif,"13,613.00",4343.84
+Tamil Nadu,Vellore,1998 - 1999,Maize,Kharif,820,231.37
+Tamil Nadu,Vellore,1998 - 1999,Moong(Green Gram),Kharif,"5,455.00",442.34
+Tamil Nadu,Vellore,1998 - 1999,Onion,Whole Year,8,10.54
+Tamil Nadu,Vellore,1998 - 1999,Pulses total,Kharif,"44,433.00",4923.37
+Tamil Nadu,Vellore,1998 - 1999,Ragi,Kharif,"10,513.00",5343.1
+Tamil Nadu,Vellore,1998 - 1999,Rice,Kharif,"77,109.00",44869.97
+Tamil Nadu,Vellore,1998 - 1999,Sesamum,Kharif,"1,457.00",159.46
+Tamil Nadu,Vellore,1998 - 1999,Sugarcane,Whole Year,"27,098.00",366598.2
+Tamil Nadu,Vellore,1998 - 1999,Sunflower,Kharif,561,93.67
+Tamil Nadu,Vellore,1998 - 1999,Sweet potato,Whole Year,10,28.73
+Tamil Nadu,Vellore,1998 - 1999,Tapioca,Whole Year,31,195.67
+Tamil Nadu,Vellore,1998 - 1999,Total foodgrain,Kharif,"1,54,471.00",6132.92
+Tamil Nadu,Vellore,1998 - 1999,Turmeric,Whole Year,435,449.99
+Tamil Nadu,Vellore,1998 - 1999,Urad,Kharif,"8,769.00",728.96
+Tamil Nadu,Vellore,1999 - 2000,Arhar/Tur,Kharif,"13,721.00",1571.14
+Tamil Nadu,Vellore,1999 - 2000,Bajra,Kharif,"3,675.00",926.16
+Tamil Nadu,Vellore,1999 - 2000,Banana,Whole Year,"4,121.00",23412.23
+Tamil Nadu,Vellore,1999 - 2000,Castor seed,Kharif,738,47.6
+Tamil Nadu,Vellore,1999 - 2000,Coriander,Whole Year,22,0.85
+Tamil Nadu,Vellore,1999 - 2000,Cotton(lint),Kharif,"3,338.00",728.96
+Tamil Nadu,Vellore,1999 - 2000,Dry chillies,Whole Year,526,100.98
+Tamil Nadu,Vellore,1999 - 2000,Groundnut,Kharif,"57,658.00",19381.02
+Tamil Nadu,Vellore,1999 - 2000,Horse-gram,Kharif,"4,980.00",356.15
+Tamil Nadu,Vellore,1999 - 2000,Jowar,Kharif,"10,994.00",2384.76
+Tamil Nadu,Vellore,1999 - 2000,Maize,Kharif,872,238.17
+Tamil Nadu,Vellore,1999 - 2000,Moong(Green Gram),Kharif,"3,969.00",366.35
+Tamil Nadu,Vellore,1999 - 2000,Onion,Whole Year,17,23.29
+Tamil Nadu,Vellore,1999 - 2000,Ragi,Kharif,"12,930.00",4252.89
+Tamil Nadu,Vellore,1999 - 2000,Rice,Kharif,"49,868.00",32452.83
+Tamil Nadu,Vellore,1999 - 2000,Sesamum,Kharif,"1,998.00",210.46
+Tamil Nadu,Vellore,1999 - 2000,Sugarcane,Whole Year,"30,528.00",452210.2
+Tamil Nadu,Vellore,1999 - 2000,Sunflower,Kharif,335,56.61
+Tamil Nadu,Vellore,1999 - 2000,Tapioca,Whole Year,4,24.14
+Tamil Nadu,Vellore,1999 - 2000,Turmeric,Whole Year,539,516.8
+Tamil Nadu,Vellore,1999 - 2000,Urad,Kharif,"7,227.00",636.48
+Tamil Nadu,Vellore,1999 - 2000,Guar seed,Whole Year,"30,528.00",41518.93
+Tamil Nadu,Vellore,1999 - 2000,Korra,Kharif,17,1.87
+Tamil Nadu,Vellore,1999 - 2000,Samai,Rabi,"2,788.00",405.11
+Tamil Nadu,Vellore,1999 - 2000,Varagu,Kharif,39,5.78
+Tamil Nadu,Vellore,2000 - 2001,Arhar/Tur,Kharif,"13,948.00",1597.15
+Tamil Nadu,Vellore,2000 - 2001,Bajra,Kharif,"3,662.00",1131.18
+Tamil Nadu,Vellore,2000 - 2001,Banana,Whole Year,"3,789.00",21526.08
+Tamil Nadu,Vellore,2000 - 2001,Castor seed,Kharif,855,55.08
+Tamil Nadu,Vellore,2000 - 2001,Coriander,Whole Year,28,1.19
+Tamil Nadu,Vellore,2000 - 2001,Cotton(lint),Kharif,"4,965.00",1004.02
+Tamil Nadu,Vellore,2000 - 2001,Dry chillies,Whole Year,417,64.94
+Tamil Nadu,Vellore,2000 - 2001,Gram,Rabi,3,0.17
+Tamil Nadu,Vellore,2000 - 2001,Groundnut,Kharif,"57,290.00",19365.21
+Tamil Nadu,Vellore,2000 - 2001,Horse-gram,Kharif,"5,509.00",369.24
+Tamil Nadu,Vellore,2000 - 2001,Jowar,Kharif,"10,344.00",1919.98
+Tamil Nadu,Vellore,2000 - 2001,Maize,Kharif,740,202.13
+Tamil Nadu,Vellore,2000 - 2001,Moong(Green Gram),Kharif,"4,087.00",324.53
+Tamil Nadu,Vellore,2000 - 2001,Onion,Whole Year,17,23.29
+Tamil Nadu,Vellore,2000 - 2001,Ragi,Kharif,"11,986.00",3885.18
+Tamil Nadu,Vellore,2000 - 2001,Rice,Kharif,"52,332.00",27733.97
+Tamil Nadu,Vellore,2000 - 2001,Sesamum,Kharif,"1,433.00",155.55
+Tamil Nadu,Vellore,2000 - 2001,Sugarcane,Whole Year,"26,879.00",398157.68
+Tamil Nadu,Vellore,2000 - 2001,Sunflower,Kharif,10,1.7
+Tamil Nadu,Vellore,2000 - 2001,Tapioca,Whole Year,9,54.23
+Tamil Nadu,Vellore,2000 - 2001,Turmeric,Whole Year,445,426.7
+Tamil Nadu,Vellore,2000 - 2001,Urad,Kharif,"8,323.00",732.87
+Tamil Nadu,Vellore,2000 - 2001,Other Cereals,Kharif,"2,835.00",412.59
+Tamil Nadu,Vellore,2000 - 2001,Other Kharif pulses,Kharif,"4,027.00",132.77
+Tamil Nadu,Vellore,2001 - 2002,Arhar/Tur,Kharif,"15,456.00",1630.3
+Tamil Nadu,Vellore,2001 - 2002,Bajra,Kharif,"3,432.00",850
+Tamil Nadu,Vellore,2001 - 2002,Cotton(lint),Kharif,"6,779.00",1084.6
+Tamil Nadu,Vellore,2001 - 2002,Groundnut,Kharif,"57,373.00",17222.7
+Tamil Nadu,Vellore,2001 - 2002,Jowar,Kharif,"10,488.00",2618
+Tamil Nadu,Vellore,2001 - 2002,Moong(Green Gram),Kharif,"4,003.00",282.2
+Tamil Nadu,Vellore,2001 - 2002,Ragi,Kharif,"10,286.00",4930
+Tamil Nadu,Vellore,2001 - 2002,Rice,Kharif,"60,113.00",39802.1
+Tamil Nadu,Vellore,2001 - 2002,Sesamum,Kharif,"1,195.00",171.7
+Tamil Nadu,Vellore,2001 - 2002,Sugarcane,Whole Year,"28,682.00",238272
+Tamil Nadu,Vellore,2001 - 2002,Sunflower,Kharif,15,3.4
+Tamil Nadu,Vellore,2001 - 2002,Urad,Kharif,"7,206.00",844.9
+Tamil Nadu,Vellore,2002 - 2003,Arhar/Tur,Kharif,"11,119.00",1094.46
+Tamil Nadu,Vellore,2002 - 2003,Bajra,Kharif,"3,453.00",531.42
+Tamil Nadu,Vellore,2002 - 2003,Banana,Whole Year,"2,051.00",12884.47
+Tamil Nadu,Vellore,2002 - 2003,Cashewnut,Whole Year,29,1.53
+Tamil Nadu,Vellore,2002 - 2003,Castor seed,Kharif,787,49.81
+Tamil Nadu,Vellore,2002 - 2003,Coriander,Whole Year,108,3.4
+Tamil Nadu,Vellore,2002 - 2003,Cotton(lint),Kharif,389,75.82
+Tamil Nadu,Vellore,2002 - 2003,Dry chillies,Whole Year,385,38.76
+Tamil Nadu,Vellore,2002 - 2003,Groundnut,Kharif,"45,984.00",9121.01
+Tamil Nadu,Vellore,2002 - 2003,Horse-gram,Kharif,"7,996.00",415.65
+Tamil Nadu,Vellore,2002 - 2003,Jowar,Kharif,"8,335.00",2008.04
+Tamil Nadu,Vellore,2002 - 2003,Maize,Kharif,805,226.95
+Tamil Nadu,Vellore,2002 - 2003,Moong(Green Gram),Kharif,"3,468.00",174.25
+Tamil Nadu,Vellore,2002 - 2003,Onion,Whole Year,39,56.1
+Tamil Nadu,Vellore,2002 - 2003,Ragi,Kharif,"5,573.00",2651.32
+Tamil Nadu,Vellore,2002 - 2003,Rice,Kharif,"26,287.00",15276.71
+Tamil Nadu,Vellore,2002 - 2003,Sesamum,Kharif,"1,629.00",137.87
+Tamil Nadu,Vellore,2002 - 2003,Sugarcane,Whole Year,"14,397.00",192861.6
+Tamil Nadu,Vellore,2002 - 2003,Sunflower,Kharif,30,5.95
+Tamil Nadu,Vellore,2002 - 2003,Sweet potato,Whole Year,4,9.35
+Tamil Nadu,Vellore,2002 - 2003,Tapioca,Whole Year,98,526.32
+Tamil Nadu,Vellore,2002 - 2003,Turmeric,Whole Year,426,269.96
+Tamil Nadu,Vellore,2002 - 2003,Urad,Kharif,"5,609.00",346.12
+Tamil Nadu,Vellore,2002 - 2003,Korra,Kharif,21,2.55
+Tamil Nadu,Vellore,2002 - 2003,Samai,Kharif,"2,369.00",160.82
+Tamil Nadu,Vellore,2002 - 2003,Varagu,Kharif,10,1.87
+Tamil Nadu,Vellore,2002 - 2003,Other Kharif pulses,Kharif,"5,152.00",169.15
+Tamil Nadu,Vellore,2002 - 2003,Ash Gourd,Whole Year,3,
+Tamil Nadu,Vellore,2002 - 2003,Bhindi,Whole Year,308,300.05
+Tamil Nadu,Vellore,2002 - 2003,Bitter Gourd,Whole Year,58,
+Tamil Nadu,Vellore,2002 - 2003,Brinjal,Whole Year,571,636.65
+Tamil Nadu,Vellore,2002 - 2003,Cabbage,Whole Year,2,19.89
+Tamil Nadu,Vellore,2002 - 2003,Citrus Fruit,Whole Year,52,9.86
+Tamil Nadu,Vellore,2002 - 2003,Coconut,Whole Year,"18,690.00",29121000
+Tamil Nadu,Vellore,2002 - 2003,Drum Stick,Whole Year,70,
+Tamil Nadu,Vellore,2002 - 2003,Grapes,Whole Year,36,89.25
+Tamil Nadu,Vellore,2002 - 2003,Jack Fruit,Whole Year,17,32.64
+Tamil Nadu,Vellore,2002 - 2003,Lab-Lab,Whole Year,17,
+Tamil Nadu,Vellore,2002 - 2003,Litchi,Whole Year,1,
+Tamil Nadu,Vellore,2002 - 2003,Mango,Whole Year,"12,403.00",5568.86
+Tamil Nadu,Vellore,2002 - 2003,Orange,Whole Year,17,4.42
+Tamil Nadu,Vellore,2002 - 2003,Other Citrus Fruit,Whole Year,4,
+Tamil Nadu,Vellore,2002 - 2003,Other Fresh Fruits,Whole Year,227,
+Tamil Nadu,Vellore,2002 - 2003,Other Vegetables,Whole Year,244,
+Tamil Nadu,Vellore,2002 - 2003,Papaya,Whole Year,1,
+Tamil Nadu,Vellore,2002 - 2003,Pineapple,Whole Year,1,5.27
+Tamil Nadu,Vellore,2002 - 2003,Pome Fruit,Whole Year,599,532.78
+Tamil Nadu,Vellore,2002 - 2003,Pome Granet,Whole Year,19,
+Tamil Nadu,Vellore,2002 - 2003,Redish,Whole Year,14,
+Tamil Nadu,Vellore,2002 - 2003,Ribed Guard,Whole Year,5,
+Tamil Nadu,Vellore,2002 - 2003,Snak Guard,Whole Year,8,
+Tamil Nadu,Vellore,2002 - 2003,Tobacco,Whole Year,116,24.82
+Tamil Nadu,Vellore,2002 - 2003,Tomato,Whole Year,699,699.55
+Tamil Nadu,Vellore,2002 - 2003,Water Melon,Whole Year,6,
+Tamil Nadu,Vellore,2002 - 2003,Yam,Whole Year,94,
+Tamil Nadu,Vellore,2003 - 2004,Arhar/Tur,Kharif,"15,268.00",1668.38
+Tamil Nadu,Vellore,2003 - 2004,Bajra,Kharif,"3,437.00",592.79
+Tamil Nadu,Vellore,2003 - 2004,Banana,Whole Year,"2,049.00",12322.11
+Tamil Nadu,Vellore,2003 - 2004,Cashewnut,Whole Year,37,2.21
+Tamil Nadu,Vellore,2003 - 2004,Castor seed,Kharif,"1,221.00",78.03
+Tamil Nadu,Vellore,2003 - 2004,Coriander,Whole Year,68,3.4
+Tamil Nadu,Vellore,2003 - 2004,Cotton(lint),Kharif,"1,124.00",539.58
+Tamil Nadu,Vellore,2003 - 2004,Dry chillies,Whole Year,495,44.88
+Tamil Nadu,Vellore,2003 - 2004,Gram,Rabi,6,0.34
+Tamil Nadu,Vellore,2003 - 2004,Groundnut,Kharif,"56,036.00",12046.03
+Tamil Nadu,Vellore,2003 - 2004,Horse-gram,Kharif,"5,607.00",226.27
+Tamil Nadu,Vellore,2003 - 2004,Jowar,Kharif,"12,492.00",2283.78
+Tamil Nadu,Vellore,2003 - 2004,Maize,Kharif,670,189.04
+Tamil Nadu,Vellore,2003 - 2004,Moong(Green Gram),Kharif,"4,271.00",119.51
+Tamil Nadu,Vellore,2003 - 2004,Onion,Whole Year,69,105.57
+Tamil Nadu,Vellore,2003 - 2004,Ragi,Kharif,"9,676.00",4308.31
+Tamil Nadu,Vellore,2003 - 2004,Rapeseed &Mustard,Rabi,1,0.17
+Tamil Nadu,Vellore,2003 - 2004,Rice,Kharif,"30,909.00",18389.07
+Tamil Nadu,Vellore,2003 - 2004,Sesamum,Kharif,"1,164.00",82.62
+Tamil Nadu,Vellore,2003 - 2004,Small millets,Kharif,"6,020.00",593.3
+Tamil Nadu,Vellore,2003 - 2004,Sugarcane,Whole Year,"12,772.00",178825.55
+Tamil Nadu,Vellore,2003 - 2004,Sunflower,Kharif,28,6.12
+Tamil Nadu,Vellore,2003 - 2004,Sweet potato,Whole Year,9,22.1
+Tamil Nadu,Vellore,2003 - 2004,Tapioca,Whole Year,121,693.09
+Tamil Nadu,Vellore,2003 - 2004,Turmeric,Whole Year,196,138.38
+Tamil Nadu,Vellore,2003 - 2004,Urad,Kharif,"7,177.00",251.6
+Tamil Nadu,Vellore,2003 - 2004,Korra,Kharif,505,62.05
+Tamil Nadu,Vellore,2003 - 2004,Varagu,Kharif,328,71.06
+Tamil Nadu,Vellore,2003 - 2004,Other Kharif pulses,Kharif,"7,386.00",243.1
+Tamil Nadu,Vellore,2003 - 2004,Ash Gourd,Whole Year,4,
+Tamil Nadu,Vellore,2003 - 2004,Bhindi,Whole Year,568,512.72
+Tamil Nadu,Vellore,2003 - 2004,Bitter Gourd,Whole Year,30,
+Tamil Nadu,Vellore,2003 - 2004,Brinjal,Whole Year,"1,465.00",3005.43
+Tamil Nadu,Vellore,2003 - 2004,Cabbage,Whole Year,1,10.88
+Tamil Nadu,Vellore,2003 - 2004,Citrus Fruit,Whole Year,72,12.75
+Tamil Nadu,Vellore,2003 - 2004,Coconut,Whole Year,"21,805.00",18156000
+Tamil Nadu,Vellore,2003 - 2004,Drum Stick,Whole Year,96,
+Tamil Nadu,Vellore,2003 - 2004,Grapes,Whole Year,33,135.32
+Tamil Nadu,Vellore,2003 - 2004,Jack Fruit,Whole Year,19,31.28
+Tamil Nadu,Vellore,2003 - 2004,Lab-Lab,Whole Year,18,
+Tamil Nadu,Vellore,2003 - 2004,Litchi,Whole Year,1,
+Tamil Nadu,Vellore,2003 - 2004,Mango,Whole Year,"12,553.00",16349.58
+Tamil Nadu,Vellore,2003 - 2004,Orange,Whole Year,18,5.95
+Tamil Nadu,Vellore,2003 - 2004,Other Citrus Fruit,Whole Year,20,
+Tamil Nadu,Vellore,2003 - 2004,Other Fresh Fruits,Whole Year,467,
+Tamil Nadu,Vellore,2003 - 2004,Other Vegetables,Whole Year,439,
+Tamil Nadu,Vellore,2003 - 2004,Papaya,Whole Year,7,
+Tamil Nadu,Vellore,2003 - 2004,Pineapple,Whole Year,1,5.27
+Tamil Nadu,Vellore,2003 - 2004,Pome Fruit,Whole Year,771,920.21
+Tamil Nadu,Vellore,2003 - 2004,Pome Granet,Whole Year,19,
+Tamil Nadu,Vellore,2003 - 2004,Redish,Whole Year,21,
+Tamil Nadu,Vellore,2003 - 2004,Ribed Guard,Whole Year,27,
+Tamil Nadu,Vellore,2003 - 2004,Snak Guard,Whole Year,13,
+Tamil Nadu,Vellore,2003 - 2004,Tomato,Whole Year,"1,254.00",1423.24
+Tamil Nadu,Vellore,2003 - 2004,Water Melon,Whole Year,17,
+Tamil Nadu,Vellore,2003 - 2004,Yam,Whole Year,33,
+Tamil Nadu,Vellore,2003 - 2004,Cucumber,Whole Year,2,
+Tamil Nadu,Vellore,2003 - 2004,Garlic,Whole Year,34,28.73
+Tamil Nadu,Vellore,2004 - 2005,Arhar/Tur,Kharif,"13,774.00",1769.19
+Tamil Nadu,Vellore,2004 - 2005,Bajra,Kharif,"4,517.00",837.59
+Tamil Nadu,Vellore,2004 - 2005,Banana,Whole Year,"2,754.00",19886.94
+Tamil Nadu,Vellore,2004 - 2005,Cashewnut,Whole Year,45,2.72
+Tamil Nadu,Vellore,2004 - 2005,Castor seed,Kharif,562,35.87
+Tamil Nadu,Vellore,2004 - 2005,Coriander,Whole Year,111,8.16
+Tamil Nadu,Vellore,2004 - 2005,Cotton(lint),Kharif,"1,885.00",869.38
+Tamil Nadu,Vellore,2004 - 2005,Dry chillies,Whole Year,665,75.31
+Tamil Nadu,Vellore,2004 - 2005,Gram,Rabi,2,0.17
+Tamil Nadu,Vellore,2004 - 2005,Groundnut,Kharif,"55,781.00",12346.25
+Tamil Nadu,Vellore,2004 - 2005,Horse-gram,Kharif,"5,189.00",274.21
+Tamil Nadu,Vellore,2004 - 2005,Jowar,Kharif,"12,464.00",2776.95
+Tamil Nadu,Vellore,2004 - 2005,Maize,Kharif,"1,040.00",293.42
+Tamil Nadu,Vellore,2004 - 2005,Moong(Green Gram),Kharif,"2,210.00",123.93
+Tamil Nadu,Vellore,2004 - 2005,Onion,Whole Year,32,52.7
+Tamil Nadu,Vellore,2004 - 2005,Ragi,Kharif,"4,263.00",1499.4
+Tamil Nadu,Vellore,2004 - 2005,Rice,Kharif,"29,399.00",15324.65
+Tamil Nadu,Vellore,2004 - 2005,Sesamum,Kharif,"1,569.00",167.11
+Tamil Nadu,Vellore,2004 - 2005,Small millets,Kharif,"4,757.00",438.09
+Tamil Nadu,Vellore,2004 - 2005,Sugarcane,Whole Year,"12,325.00",170117.47
+Tamil Nadu,Vellore,2004 - 2005,Sunflower,Kharif,79,14.28
+Tamil Nadu,Vellore,2004 - 2005,Sweet potato,Whole Year,8,20.57
+Tamil Nadu,Vellore,2004 - 2005,Tapioca,Whole Year,58,406.98
+Tamil Nadu,Vellore,2004 - 2005,Turmeric,Whole Year,657,612
+Tamil Nadu,Vellore,2004 - 2005,Urad,Kharif,"4,380.00",251.94
+Tamil Nadu,Vellore,2004 - 2005,Other Kharif pulses,Kharif,"4,285.00",140.93
+Tamil Nadu,Vellore,2004 - 2005,Coconut,Whole Year,"20,928.00",32708000
+Tamil Nadu,Vellore,2005 - 2006,Arhar/Tur,Kharif,"12,321.00",766.53
+Tamil Nadu,Vellore,2005 - 2006,Bajra,Kharif,"2,884.00",529.55
+Tamil Nadu,Vellore,2005 - 2006,Banana,Whole Year,"4,926.00",41120.96
+Tamil Nadu,Vellore,2005 - 2006,Cashewnut,Whole Year,23,1.53
+Tamil Nadu,Vellore,2005 - 2006,Castor seed,Kharif,257,16.32
+Tamil Nadu,Vellore,2005 - 2006,Coriander,Whole Year,37,1.87
+Tamil Nadu,Vellore,2005 - 2006,Cotton(lint),Kharif,"7,013.00",1629.45
+Tamil Nadu,Vellore,2005 - 2006,Dry chillies,Whole Year,330,36.38
+Tamil Nadu,Vellore,2005 - 2006,Gram,Rabi,1,
+Tamil Nadu,Vellore,2005 - 2006,Groundnut,Kharif,"59,842.00",14845.59
+Tamil Nadu,Vellore,2005 - 2006,Horse-gram,Kharif,"3,730.00",214.71
+Tamil Nadu,Vellore,2005 - 2006,Jowar,Kharif,"10,462.00",2161.21
+Tamil Nadu,Vellore,2005 - 2006,Maize,Kharif,273,
+Tamil Nadu,Vellore,2005 - 2006,Moong(Green Gram),Kharif,763,33.49
+Tamil Nadu,Vellore,2005 - 2006,Onion,Whole Year,36,49.13
+Tamil Nadu,Vellore,2005 - 2006,Ragi,Kharif,"6,842.00",2104.6
+Tamil Nadu,Vellore,2005 - 2006,Rapeseed &Mustard,Rabi,8,0.34
+Tamil Nadu,Vellore,2005 - 2006,Rice,Kharif,"58,163.00",28466.67
+Tamil Nadu,Vellore,2005 - 2006,Sesamum,Kharif,794,46.92
+Tamil Nadu,Vellore,2005 - 2006,Small millets,Kharif,"3,616.00",344.93
+Tamil Nadu,Vellore,2005 - 2006,Sugarcane,Whole Year,"17,202.00",239863.2
+Tamil Nadu,Vellore,2005 - 2006,Sunflower,Kharif,89,18.7
+Tamil Nadu,Vellore,2005 - 2006,Sweet potato,Whole Year,7,24.82
+Tamil Nadu,Vellore,2005 - 2006,Tapioca,Whole Year,114,740.52
+Tamil Nadu,Vellore,2005 - 2006,Turmeric,Whole Year,718,673.71
+Tamil Nadu,Vellore,2005 - 2006,Urad,Kharif,"1,346.00",62.56
+Tamil Nadu,Vellore,2005 - 2006,Other Kharif pulses,Kharif,"1,927.00",163.71
+Tamil Nadu,Vellore,2005 - 2006,Coconut,Whole Year,"23,098.00",47005000
+Tamil Nadu,Vellore,2005 - 2006,Arecanut,Whole Year,3,0.51
+Tamil Nadu,Vellore,2005 - 2006,Black pepper,Whole Year,1,
+Tamil Nadu,Vellore,2005 - 2006,Niger seed,Kharif,90,
+Tamil Nadu,Vellore,2005 - 2006,Potato,Whole Year,1,2.55
+Tamil Nadu,Vellore,2005 - 2006,Sannhamp,Kharif,6,
+Tamil Nadu,Vellore,2005 - 2006,Soyabean,Kharif,11,
+Tamil Nadu,Vellore,2006 - 2007,Arhar/Tur,Whole Year,"9,828.00",1151.41
+Tamil Nadu,Vellore,2006 - 2007,Bajra,Whole Year,"2,330.00",452.88
+Tamil Nadu,Vellore,2006 - 2007,Banana,Whole Year,"6,712.00",61141.69
+Tamil Nadu,Vellore,2006 - 2007,Cashewnut,Whole Year,24,1.87
+Tamil Nadu,Vellore,2006 - 2007,Castor seed,Whole Year,200,12.75
+Tamil Nadu,Vellore,2006 - 2007,Coriander,Whole Year,65,3.57
+Tamil Nadu,Vellore,2006 - 2007,Cotton(lint),Whole Year,"5,765.00",2574.31
+Tamil Nadu,Vellore,2006 - 2007,Dry chillies,Whole Year,396,46.75
+Tamil Nadu,Vellore,2006 - 2007,Gram,Whole Year,47,3.23
+Tamil Nadu,Vellore,2006 - 2007,Groundnut,Whole Year,"52,822.00",14952.69
+Tamil Nadu,Vellore,2006 - 2007,Horse-gram,Whole Year,"4,248.00",427.72
+Tamil Nadu,Vellore,2006 - 2007,Jowar,Whole Year,"9,340.00",1624.86
+Tamil Nadu,Vellore,2006 - 2007,Maize,Whole Year,370,290.7
+Tamil Nadu,Vellore,2006 - 2007,Moong(Green Gram),Whole Year,708,29.24
+Tamil Nadu,Vellore,2006 - 2007,Onion,Whole Year,54,80.07
+Tamil Nadu,Vellore,2006 - 2007,Ragi,Whole Year,"6,292.00",2300.27
+Tamil Nadu,Vellore,2006 - 2007,Rapeseed &Mustard,Whole Year,2,
+Tamil Nadu,Vellore,2006 - 2007,Rice,Kharif,"41,687.00",21962.81
+Tamil Nadu,Vellore,2006 - 2007,Sesamum,Whole Year,896,78.37
+Tamil Nadu,Vellore,2006 - 2007,Small millets,Kharif,"3,478.00",376.21
+Tamil Nadu,Vellore,2006 - 2007,Sugarcane,Whole Year,"22,680.00",371514.09
+Tamil Nadu,Vellore,2006 - 2007,Sunflower,Whole Year,58,18.02
+Tamil Nadu,Vellore,2006 - 2007,Sweet potato,Whole Year,10,28.56
+Tamil Nadu,Vellore,2006 - 2007,Tapioca,Whole Year,291,1996.65
+Tamil Nadu,Vellore,2006 - 2007,Turmeric,Whole Year,861,840.99
+Tamil Nadu,Vellore,2006 - 2007,Urad,Whole Year,"1,625.00",181.22
+Tamil Nadu,Vellore,2006 - 2007,Coconut,Whole Year,"22,569.00",45118000
+Tamil Nadu,Vellore,2006 - 2007,Arecanut,Whole Year,15,3.57
+Tamil Nadu,Vellore,2006 - 2007,Black pepper,Whole Year,1,
+Tamil Nadu,Vellore,2006 - 2007,Potato,Whole Year,1,2.55
+Tamil Nadu,Vellore,2006 - 2007,Cardamom,Whole Year,2,
+Tamil Nadu,Vellore,2006 - 2007,Wheat,Rabi,4,
+Tamil Nadu,Vellore,2007 - 2008,Arhar/Tur,Whole Year,"8,992.00",943.67
+Tamil Nadu,Vellore,2007 - 2008,Bajra,Whole Year,"2,094.00",646.68
+Tamil Nadu,Vellore,2007 - 2008,Banana,Whole Year,"7,155.00",97269.41
+Tamil Nadu,Vellore,2007 - 2008,Cashewnut,Whole Year,26,2.55
+Tamil Nadu,Vellore,2007 - 2008,Castor seed,Whole Year,133,8.5
+Tamil Nadu,Vellore,2007 - 2008,Coriander,Whole Year,93,6.12
+Tamil Nadu,Vellore,2007 - 2008,Cotton(lint),Whole Year,"6,625.00",2466.7
+Tamil Nadu,Vellore,2007 - 2008,Dry chillies,Whole Year,592,50.83
+Tamil Nadu,Vellore,2007 - 2008,Gram,Whole Year,35,2.38
+Tamil Nadu,Vellore,2007 - 2008,Groundnut,Whole Year,"54,871.00",17587.18
+Tamil Nadu,Vellore,2007 - 2008,Horse-gram,Whole Year,"4,788.00",323.34
+Tamil Nadu,Vellore,2007 - 2008,Jowar,Whole Year,"8,945.00",2045.44
+Tamil Nadu,Vellore,2007 - 2008,Maize,Whole Year,511,334.9
+Tamil Nadu,Vellore,2007 - 2008,Moong(Green Gram),Whole Year,710,61.37
+Tamil Nadu,Vellore,2007 - 2008,Onion,Whole Year,44,72.08
+Tamil Nadu,Vellore,2007 - 2008,Ragi,Whole Year,"6,391.00",2613.41
+Tamil Nadu,Vellore,2007 - 2008,Rapeseed &Mustard,Whole Year,26,1.02
+Tamil Nadu,Vellore,2007 - 2008,Rice,Kharif,"44,326.00",25222.39
+Tamil Nadu,Vellore,2007 - 2008,Sesamum,Whole Year,"1,168.00",81.09
+Tamil Nadu,Vellore,2007 - 2008,Small millets,Kharif,"3,468.00",406.98
+Tamil Nadu,Vellore,2007 - 2008,Sugarcane,Whole Year,"20,938.00",330648.98
+Tamil Nadu,Vellore,2007 - 2008,Sunflower,Whole Year,275,74.29
+Tamil Nadu,Vellore,2007 - 2008,Sweet potato,Whole Year,5,11.56
+Tamil Nadu,Vellore,2007 - 2008,Tapioca,Whole Year,459,3293.07
+Tamil Nadu,Vellore,2007 - 2008,Turmeric,Whole Year,760,690.88
+Tamil Nadu,Vellore,2007 - 2008,Urad,Whole Year,"1,489.00",148.58
+Tamil Nadu,Vellore,2007 - 2008,Coconut,Whole Year,"22,619.00",36924000
+Tamil Nadu,Vellore,2007 - 2008,Tobacco,Whole Year,1,0.34
+Tamil Nadu,Vellore,2007 - 2008,Arecanut,Whole Year,2,0.68
+Tamil Nadu,Vellore,2007 - 2008,Black pepper,Whole Year,1,
+Tamil Nadu,Vellore,2007 - 2008,Potato,Whole Year,5,14.28
+Tamil Nadu,Vellore,2007 - 2008,Ginger,Whole Year,1,3.23
+Tamil Nadu,Vellore,2008 - 2009,Arhar/Tur,Whole Year,"8,100.00",696.15
+Tamil Nadu,Vellore,2008 - 2009,Bajra,Whole Year,"1,917.00",245.14
+Tamil Nadu,Vellore,2008 - 2009,Banana,Whole Year,"6,918.00",32680.46
+Tamil Nadu,Vellore,2008 - 2009,Cashewnut,Whole Year,26,2.38
+Tamil Nadu,Vellore,2008 - 2009,Castor seed,Whole Year,221,13.94
+Tamil Nadu,Vellore,2008 - 2009,Coriander,Whole Year,166,9.69
+Tamil Nadu,Vellore,2008 - 2009,Cotton(lint),Whole Year,"6,689.00",1980.67
+Tamil Nadu,Vellore,2008 - 2009,Dry chillies,Whole Year,466,39.95
+Tamil Nadu,Vellore,2008 - 2009,Gram,Whole Year,119,7.99
+Tamil Nadu,Vellore,2008 - 2009,Groundnut,Whole Year,"51,061.00",15016.1
+Tamil Nadu,Vellore,2008 - 2009,Horse-gram,Whole Year,"3,933.00",252.62
+Tamil Nadu,Vellore,2008 - 2009,Jowar,Whole Year,"7,605.00",1040.91
+Tamil Nadu,Vellore,2008 - 2009,Maize,Whole Year,465,462.74
+Tamil Nadu,Vellore,2008 - 2009,Moong(Green Gram),Whole Year,612,23.46
+Tamil Nadu,Vellore,2008 - 2009,Onion,Whole Year,19,32.13
+Tamil Nadu,Vellore,2008 - 2009,Ragi,Whole Year,"6,135.00",2593.69
+Tamil Nadu,Vellore,2008 - 2009,Rapeseed &Mustard,Whole Year,7,0.34
+Tamil Nadu,Vellore,2008 - 2009,Rice,Kharif,"47,417.00",29218.41
+Tamil Nadu,Vellore,2008 - 2009,Sesamum,Whole Year,515,37.23
+Tamil Nadu,Vellore,2008 - 2009,Small millets,Kharif,"3,386.00",417.35
+Tamil Nadu,Vellore,2008 - 2009,Sugarcane,Whole Year,"16,775.00",268928.61
+Tamil Nadu,Vellore,2008 - 2009,Sunflower,Whole Year,491,111.35
+Tamil Nadu,Vellore,2008 - 2009,Sweet potato,Whole Year,22,49.64
+Tamil Nadu,Vellore,2008 - 2009,Tapioca,Whole Year,331,2052.24
+Tamil Nadu,Vellore,2008 - 2009,Turmeric,Whole Year,683,669.8
+Tamil Nadu,Vellore,2008 - 2009,Urad,Whole Year,"1,448.00",77.52
+Tamil Nadu,Vellore,2008 - 2009,Coconut,Whole Year,"22,416.00",33388000
+Tamil Nadu,Vellore,2008 - 2009,Arecanut,Whole Year,4,1.36
+Tamil Nadu,Vellore,2008 - 2009,Black pepper,Whole Year,1,
+Tamil Nadu,Vellore,2008 - 2009,Potato,Whole Year,3,9.35
+Tamil Nadu,Vellore,2009 - 2010,Arhar/Tur,Whole Year,"7,648.00",998.75
+Tamil Nadu,Vellore,2009 - 2010,Bajra,Whole Year,"1,830.00",400.18
+Tamil Nadu,Vellore,2009 - 2010,Banana,Whole Year,"6,645.00",48320.46
+Tamil Nadu,Vellore,2009 - 2010,Cashewnut,Whole Year,23,2.04
+Tamil Nadu,Vellore,2009 - 2010,Castor seed,Whole Year,116,7.31
+Tamil Nadu,Vellore,2009 - 2010,Coriander,Whole Year,100,6.8
+Tamil Nadu,Vellore,2009 - 2010,Cotton(lint),Whole Year,"6,928.00",2236.86
+Tamil Nadu,Vellore,2009 - 2010,Dry chillies,Whole Year,505,45.9
+Tamil Nadu,Vellore,2009 - 2010,Gram,Whole Year,160,10.88
+Tamil Nadu,Vellore,2009 - 2010,Groundnut,Whole Year,"43,685.00",14284.59
+Tamil Nadu,Vellore,2009 - 2010,Horse-gram,Whole Year,"4,611.00",367.88
+Tamil Nadu,Vellore,2009 - 2010,Jowar,Whole Year,"7,369.00",1069.64
+Tamil Nadu,Vellore,2009 - 2010,Maize,Whole Year,396,429.76
+Tamil Nadu,Vellore,2009 - 2010,Moong(Green Gram),Whole Year,731,60.01
+Tamil Nadu,Vellore,2009 - 2010,Onion,Whole Year,20,33.15
+Tamil Nadu,Vellore,2009 - 2010,Ragi,Whole Year,"5,491.00",2335.8
+Tamil Nadu,Vellore,2009 - 2010,Rapeseed &Mustard,Whole Year,7,0.34
+Tamil Nadu,Vellore,2009 - 2010,Rice,Kharif,"39,765.00",23091.78
+Tamil Nadu,Vellore,2009 - 2010,Sesamum,Whole Year,702,39.61
+Tamil Nadu,Vellore,2009 - 2010,Small millets,Kharif,"3,368.00",557.09
+Tamil Nadu,Vellore,2009 - 2010,Sugarcane,Whole Year,"14,329.00",185999.04
+Tamil Nadu,Vellore,2009 - 2010,Sunflower,Whole Year,145,32.81
+Tamil Nadu,Vellore,2009 - 2010,Sweet potato,Whole Year,17,42.33
+Tamil Nadu,Vellore,2009 - 2010,Tapioca,Whole Year,375,2197.42
+Tamil Nadu,Vellore,2009 - 2010,Turmeric,Whole Year,711,612.51
+Tamil Nadu,Vellore,2009 - 2010,Urad,Whole Year,"1,640.00",105.74
+Tamil Nadu,Vellore,2009 - 2010,Coconut,Whole Year,"22,203.00",38658000
+Tamil Nadu,Vellore,2009 - 2010,Tobacco,Whole Year,2,0.51
+Tamil Nadu,Vellore,2009 - 2010,Garlic,Whole Year,1,0.17
+Tamil Nadu,Vellore,2009 - 2010,Arecanut,Whole Year,4,1.36
+Tamil Nadu,Vellore,2009 - 2010,Potato,Whole Year,6,18.7
+Tamil Nadu,Vellore,2009 - 2010,Cardamom,Whole Year,4,
+Tamil Nadu,Vellore,2010 - 2011,Arhar/Tur,Kharif,"9,975.00",736.95
+Tamil Nadu,Vellore,2010 - 2011,Castor seed,Kharif,150,10.37
+Tamil Nadu,Vellore,2010 - 2011,Cotton(lint),Kharif,"5,713.00",2227.34
+Tamil Nadu,Vellore,2010 - 2011,Gram,Rabi,410,27.71
+Tamil Nadu,Vellore,2010 - 2011,Groundnut,Kharif,"43,182.00",16629.57
+Tamil Nadu,Vellore,2010 - 2011,Horse-gram,Kharif,"4,080.00",202.47
+Tamil Nadu,Vellore,2010 - 2011,Maize,Kharif,336,270.81
+Tamil Nadu,Vellore,2010 - 2011,Moong(Green Gram),Kharif,712,76.67
+Tamil Nadu,Vellore,2010 - 2011,Ragi,Kharif,"4,595.00",2472.31
+Tamil Nadu,Vellore,2010 - 2011,Rice,Kharif,"43,222.00",25980.25
+Tamil Nadu,Vellore,2010 - 2011,Sesamum,Whole Year,494,38.76
+Tamil Nadu,Vellore,2010 - 2011,Sugarcane,Whole Year,"14,034.00",215513.42
+Tamil Nadu,Vellore,2010 - 2011,Sunflower,Kharif,15,3.06
+Tamil Nadu,Vellore,2010 - 2011,Urad,Kharif,"1,527.00",118.49
+Tamil Nadu,Vellore,2011 - 2012,Arhar/Tur,Whole Year,"10,392.00",1364.93
+Tamil Nadu,Vellore,2011 - 2012,Bajra,Kharif,"1,917.00",601.46
+Tamil Nadu,Vellore,2011 - 2012,Bajra,Rabi,68,33.83
+Tamil Nadu,Vellore,2011 - 2012,Banana,Whole Year,"6,179.00",50584.52
+Tamil Nadu,Vellore,2011 - 2012,Cashewnut,Whole Year,11,0.51
+Tamil Nadu,Vellore,2011 - 2012,Castor seed,Whole Year,291,9.52
+Tamil Nadu,Vellore,2011 - 2012,Coriander,Whole Year,93,7.31
+Tamil Nadu,Vellore,2011 - 2012,Cotton(lint),Kharif,"6,995.00",2331.38
+Tamil Nadu,Vellore,2011 - 2012,Cotton(lint),Rabi,146,68.34
+Tamil Nadu,Vellore,2011 - 2012,Dry chillies,Whole Year,916,68
+Tamil Nadu,Vellore,2011 - 2012,Gram,Whole Year,1,0.17
+Tamil Nadu,Vellore,2011 - 2012,Groundnut,Kharif,"36,522.00",12932.07
+Tamil Nadu,Vellore,2011 - 2012,Groundnut,Rabi,"5,991.00",3381.3
+Tamil Nadu,Vellore,2011 - 2012,Horse-gram,Whole Year,"4,748.00",459.68
+Tamil Nadu,Vellore,2011 - 2012,Jowar,Kharif,"6,102.00",1644.92
+Tamil Nadu,Vellore,2011 - 2012,Jowar,Rabi,5,1.36
+Tamil Nadu,Vellore,2011 - 2012,Maize,Kharif,559,539.92
+Tamil Nadu,Vellore,2011 - 2012,Maize,Rabi,335,378.76
+Tamil Nadu,Vellore,2011 - 2012,Moong(Green Gram),Whole Year,"1,022.00",117.81
+Tamil Nadu,Vellore,2011 - 2012,Onion,Whole Year,47,93.67
+Tamil Nadu,Vellore,2011 - 2012,Ragi,Kharif,"1,883.00",717.91
+Tamil Nadu,Vellore,2011 - 2012,Ragi,Rabi,"3,048.00",1776.84
+Tamil Nadu,Vellore,2011 - 2012,Rapeseed &Mustard,Rabi,4,0.17
+Tamil Nadu,Vellore,2011 - 2012,Rice,Kharif,"37,988.00",25715.22
+Tamil Nadu,Vellore,2011 - 2012,Sesamum,Whole Year,664,66.98
+Tamil Nadu,Vellore,2011 - 2012,Small millets,Whole Year,"2,408.00",494.19
+Tamil Nadu,Vellore,2011 - 2012,Sugarcane,Whole Year,"15,085.00",248274.12
+Tamil Nadu,Vellore,2011 - 2012,Sunflower,Whole Year,49,14.96
+Tamil Nadu,Vellore,2011 - 2012,Sweet potato,Whole Year,7,24.31
+Tamil Nadu,Vellore,2011 - 2012,Tapioca,Whole Year,579,3707.19
+Tamil Nadu,Vellore,2011 - 2012,Turmeric,Whole Year,"1,824.00",1698.64
+Tamil Nadu,Vellore,2011 - 2012,Urad,Whole Year,"2,157.00",214.37
+Tamil Nadu,Vellore,2011 - 2012,Coconut,Whole Year,"22,680.00",50745000
+Tamil Nadu,Vellore,2011 - 2012,Arecanut,Whole Year,7,2.89
+Tamil Nadu,Vellore,2011 - 2012,Cardamom,Whole Year,5,
+Tamil Nadu,Vellore,2011 - 2012,Wheat,Kharif,15,
+Tamil Nadu,Vellore,2011 - 2012,Jute,Kharif,1,
+Tamil Nadu,Vellore,2012 - 2013,Arhar/Tur,Kharif,"13,475.00",1824.27
+Tamil Nadu,Vellore,2012 - 2013,Castor seed,Kharif,441,15.5992
+Tamil Nadu,Vellore,2012 - 2013,Cotton(lint),Kharif,"7,725.00",3080.06
+Tamil Nadu,Vellore,2012 - 2013,Groundnut,Kharif,"38,849.00",14024.15
+Tamil Nadu,Vellore,2012 - 2013,Horse-gram,Kharif,"6,093.00",520.54
+Tamil Nadu,Vellore,2012 - 2013,Maize,Kharif,"1,143.00",643.79
+Tamil Nadu,Vellore,2012 - 2013,Moong(Green Gram),Kharif,"1,441.00",64.26
+Tamil Nadu,Vellore,2012 - 2013,Ragi,Kharif,"4,459.00",1980.5
+Tamil Nadu,Vellore,2012 - 2013,Rice,Kharif,"35,707.00",25976.68
+Tamil Nadu,Vellore,2012 - 2013,Sesamum,Whole Year,601,52.36
+Tamil Nadu,Vellore,2012 - 2013,Sugarcane,Whole Year,"13,182.00",211535.93
+Tamil Nadu,Vellore,2012 - 2013,Sunflower,Kharif,28,5.61
+Tamil Nadu,Vellore,2012 - 2013,Urad,Kharif,"2,476.00",234.43
+Tamil Nadu,Vellore,2013 - 2014,Arhar/Tur,Whole Year,"12,542.00",1761.03
+Tamil Nadu,Vellore,2013 - 2014,Bajra,Kharif,"1,700.00",737.63
+Tamil Nadu,Vellore,2013 - 2014,Bajra,Rabi,133,45.22
+Tamil Nadu,Vellore,2013 - 2014,Banana,Whole Year,"4,206.00",21878.83
+Tamil Nadu,Vellore,2013 - 2014,Cashewnut,Whole Year,9,0.51
+Tamil Nadu,Vellore,2013 - 2014,Castor seed,Kharif,275,17.51
+Tamil Nadu,Vellore,2013 - 2014,Coriander,Whole Year,70,4.08
+Tamil Nadu,Vellore,2013 - 2014,Cotton(lint),Kharif,"6,125.00",2800.92
+Tamil Nadu,Vellore,2013 - 2014,Cotton(lint),Rabi,345,140.76
+Tamil Nadu,Vellore,2013 - 2014,Dry chillies,Whole Year,682,94.01
+Tamil Nadu,Vellore,2013 - 2014,Groundnut,Kharif,"30,895.00",12571.33
+Tamil Nadu,Vellore,2013 - 2014,Groundnut,Rabi,"5,930.00",3476.84
+Tamil Nadu,Vellore,2013 - 2014,Horse-gram,Rabi,"9,976.00",1440.41
+Tamil Nadu,Vellore,2013 - 2014,Jowar,Kharif,"5,830.00",898.45
+Tamil Nadu,Vellore,2013 - 2014,Jowar,Rabi,77,28.22
+Tamil Nadu,Vellore,2013 - 2014,Maize,Kharif,"1,533.00",1703.57
+Tamil Nadu,Vellore,2013 - 2014,Maize,Rabi,"3,946.00",3355.63
+Tamil Nadu,Vellore,2013 - 2014,Moong(Green Gram),Kharif,"1,306.00",124.95
+Tamil Nadu,Vellore,2013 - 2014,Moong(Green Gram),Rabi,458,62.73
+Tamil Nadu,Vellore,2013 - 2014,Onion,Kharif,19,37.57
+Tamil Nadu,Vellore,2013 - 2014,Onion,Rabi,13,18.7
+Tamil Nadu,Vellore,2013 - 2014,Ragi,Kharif,"4,129.00",2414.51
+Tamil Nadu,Vellore,2013 - 2014,Ragi,Rabi,"4,799.00",3873.28
+Tamil Nadu,Vellore,2013 - 2014,Rice,Kharif,"39,366.00",32724.32
+Tamil Nadu,Vellore,2013 - 2014,Sesamum,Kharif,31,2.89
+Tamil Nadu,Vellore,2013 - 2014,Sesamum,Rabi,215,20.4
+Tamil Nadu,Vellore,2013 - 2014,Small millets,Whole Year,"2,196.00",335.75
+Tamil Nadu,Vellore,2013 - 2014,Sugarcane,Whole Year,"11,591.00",185928.49
+Tamil Nadu,Vellore,2013 - 2014,Sunflower,Kharif,8,2.38
+Tamil Nadu,Vellore,2013 - 2014,Sunflower,Rabi,3,0.51
+Tamil Nadu,Vellore,2013 - 2014,Sweet potato,Whole Year,3,10.71
+Tamil Nadu,Vellore,2013 - 2014,Tapioca,Whole Year,213,1083.41
+Tamil Nadu,Vellore,2013 - 2014,Turmeric,Whole Year,739,801.21
+Tamil Nadu,Vellore,2013 - 2014,Urad,Kharif,"1,866.00",186.32
+Tamil Nadu,Vellore,2013 - 2014,Urad,Rabi,801,116.28
+Tamil Nadu,Vellore,2013 - 2014,Coconut,Whole Year,"21,512.00",39610000
+Tamil Nadu,Vellore,2013 - 2014,Tobacco,Whole Year,4,0.34
+Tamil Nadu,Vellore,2013 - 2014,Arecanut,Whole Year,13,2.89
+Tamil Nadu,Vellore,2013 - 2014,Cardamom,Whole Year,7,
+Tamil Nadu,Vellore,2013 - 2014,Ginger,Whole Year,4,4.76
+Tamil Nadu,Vellore,2014 - 2015,Bajra,Kharif,"2,050.00",1666.68
+Tamil Nadu,Vellore,2014 - 2015,Bajra,Rabi,82,43.86
+Tamil Nadu,Vellore,2014 - 2015,Banana,Whole Year,"3,726.00",19499.85
+Tamil Nadu,Vellore,2014 - 2015,Cashewnut,Whole Year,6,0.34
+Tamil Nadu,Vellore,2014 - 2015,Castor seed,Kharif,412,26.18
+Tamil Nadu,Vellore,2014 - 2015,Coriander,Whole Year,172,11.22
+Tamil Nadu,Vellore,2014 - 2015,Cotton(lint),Kharif,"8,503.00",3944
+Tamil Nadu,Vellore,2014 - 2015,Cotton(lint),Rabi,140,81.26
+Tamil Nadu,Vellore,2014 - 2015,Dry chillies,Whole Year,924,127.33
+Tamil Nadu,Vellore,2014 - 2015,Gram,Rabi,248,20.23
+Tamil Nadu,Vellore,2014 - 2015,Groundnut,Kharif,"32,394.00",14575.97
+Tamil Nadu,Vellore,2014 - 2015,Groundnut,Rabi,"5,336.00",3175.94
+Tamil Nadu,Vellore,2014 - 2015,Horse-gram,Kharif,185,31.62
+Tamil Nadu,Vellore,2014 - 2015,Horse-gram,Rabi,"10,508.00",1805.74
+Tamil Nadu,Vellore,2014 - 2015,Jowar,Kharif,"6,899.00",3278.96
+Tamil Nadu,Vellore,2014 - 2015,Jowar,Rabi,148,55.08
+Tamil Nadu,Vellore,2014 - 2015,Maize,Kharif,"1,224.00",1813.39
+Tamil Nadu,Vellore,2014 - 2015,Maize,Rabi,"4,135.00",5272.04
+Tamil Nadu,Vellore,2014 - 2015,Moong(Green Gram),Kharif,"1,166.00",153.85
+Tamil Nadu,Vellore,2014 - 2015,Moong(Green Gram),Rabi,"1,167.00",157.59
+Tamil Nadu,Vellore,2014 - 2015,Onion,Kharif,57,30.26
+Tamil Nadu,Vellore,2014 - 2015,Onion,Rabi,14,20.57
+Tamil Nadu,Vellore,2014 - 2015,Ragi,Kharif,"3,337.00",1729.41
+Tamil Nadu,Vellore,2014 - 2015,Ragi,Rabi,"5,631.00",4384.47
+Tamil Nadu,Vellore,2014 - 2015,Rice,Kharif,"36,583.00",33103.25
+Tamil Nadu,Vellore,2014 - 2015,Sesamum,Kharif,103,9.01
+Tamil Nadu,Vellore,2014 - 2015,Sesamum,Rabi,854,107.1
+Tamil Nadu,Vellore,2014 - 2015,Small millets,Kharif,"2,190.00",351.73
+Tamil Nadu,Vellore,2014 - 2015,Sugarcane,Whole Year,"8,789.00",125113.2
+Tamil Nadu,Vellore,2014 - 2015,Sunflower,Kharif,28,7.14
+Tamil Nadu,Vellore,2014 - 2015,Sunflower,Rabi,6,1.36
+Tamil Nadu,Vellore,2014 - 2015,Tapioca,Whole Year,284,1510.96
+Tamil Nadu,Vellore,2014 - 2015,Turmeric,Whole Year,455,366.18
+Tamil Nadu,Vellore,2014 - 2015,Urad,Kharif,"2,005.00",274.55
+Tamil Nadu,Vellore,2014 - 2015,Urad,Rabi,"1,058.00",178.16
+Tamil Nadu,Vellore,2014 - 2015,Coconut,Whole Year,"21,327.00",32691000
+Tamil Nadu,Vellore,2014 - 2015,Arecanut,Whole Year,4,0.85
+Tamil Nadu,Vellore,2014 - 2015,Potato,Kharif,2,3.91
+Tamil Nadu,Vellore,2014 - 2015,Cardamom,Whole Year,1,
+Tamil Nadu,Vellore,2014 - 2015,Ginger,Whole Year,5,3.57
+Tamil Nadu,Vellore,2014 - 2015,Masoor,Kharif,"13,584.00",3919.69
+Tamil Nadu,Vellore,2015 - 2016,Bajra,Kharif,"2,562.00",2077.57
+Tamil Nadu,Vellore,2015 - 2016,Bajra,Rabi,11,4.59
+Tamil Nadu,Vellore,2015 - 2016,Banana,Whole Year,"2,819.00",20052.35
+Tamil Nadu,Vellore,2015 - 2016,Cashewnut,Whole Year,17,0.85
+Tamil Nadu,Vellore,2015 - 2016,Castor seed,Kharif,399,25.33
+Tamil Nadu,Vellore,2015 - 2016,Coriander,Whole Year,68,6.8
+Tamil Nadu,Vellore,2015 - 2016,Cotton(lint),Kharif,"8,016.00",2340.73
+Tamil Nadu,Vellore,2015 - 2016,Cotton(lint),Rabi,95,47.94
+Tamil Nadu,Vellore,2015 - 2016,Dry chillies,Whole Year,908,323
+Tamil Nadu,Vellore,2015 - 2016,Gram,Rabi,19,1.7
+Tamil Nadu,Vellore,2015 - 2016,Groundnut,Kharif,"31,536.00",16694.51
+Tamil Nadu,Vellore,2015 - 2016,Groundnut,Rabi,"3,078.00",1337.39
+Tamil Nadu,Vellore,2015 - 2016,Horse-gram,Kharif,58,6.97
+Tamil Nadu,Vellore,2015 - 2016,Horse-gram,Rabi,"9,289.00",1125.91
+Tamil Nadu,Vellore,2015 - 2016,Jowar,Kharif,"6,282.00",1740.8
+Tamil Nadu,Vellore,2015 - 2016,Jowar,Rabi,21,5.78
+Tamil Nadu,Vellore,2015 - 2016,Maize,Kharif,"1,899.00",2373.37
+Tamil Nadu,Vellore,2015 - 2016,Maize,Rabi,"1,690.00",1966.05
+Tamil Nadu,Vellore,2015 - 2016,Moong(Green Gram),Kharif,"1,453.00",190.91
+Tamil Nadu,Vellore,2015 - 2016,Moong(Green Gram),Rabi,"1,175.00",104.55
+Tamil Nadu,Vellore,2015 - 2016,Onion,Kharif,17,27.88
+Tamil Nadu,Vellore,2015 - 2016,Onion,Rabi,40,44.03
+Tamil Nadu,Vellore,2015 - 2016,Ragi,Kharif,"2,393.00",1211.42
+Tamil Nadu,Vellore,2015 - 2016,Ragi,Rabi,"4,124.00",2800.07
+Tamil Nadu,Vellore,2015 - 2016,Rice,Kharif,"51,771.00",34378.08
+Tamil Nadu,Vellore,2015 - 2016,Sesamum,Kharif,116,13.09
+Tamil Nadu,Vellore,2015 - 2016,Sesamum,Rabi,107,11.22
+Tamil Nadu,Vellore,2015 - 2016,Small millets,Kharif,"2,249.00",466.82
+Tamil Nadu,Vellore,2015 - 2016,Small millets,Rabi,2,0.34
+Tamil Nadu,Vellore,2015 - 2016,Sugarcane,Whole Year,"7,296.00",99225.6
+Tamil Nadu,Vellore,2015 - 2016,Sunflower,Kharif,14,3.4
+Tamil Nadu,Vellore,2015 - 2016,Sunflower,Rabi,39,6.29
+Tamil Nadu,Vellore,2015 - 2016,Sweet potato,Whole Year,14,38.76
+Tamil Nadu,Vellore,2015 - 2016,Tapioca,Whole Year,240,1425.96
+Tamil Nadu,Vellore,2015 - 2016,Turmeric,Whole Year,417,482.8
+Tamil Nadu,Vellore,2015 - 2016,Urad,Kharif,"2,040.00",240.04
+Tamil Nadu,Vellore,2015 - 2016,Urad,Rabi,944,112.54
+Tamil Nadu,Vellore,2015 - 2016,Other Kharif pulses,Kharif,"2,835.00",281.86
+Tamil Nadu,Vellore,2015 - 2016,Coconut,Whole Year,"20,805.00",41616000
+Tamil Nadu,Vellore,2015 - 2016,Arecanut,Whole Year,3,0.85
+Tamil Nadu,Vellore,2015 - 2016,Cardamom,Whole Year,4,0.34
+Tamil Nadu,Vellore,2015 - 2016,Ginger,Whole Year,1,1.53
+Tamil Nadu,Vellore,2015 - 2016,Masoor,Kharif,"13,651.00",2334.61
+Tamil Nadu,Vellore,2016 - 2017,Arhar/Tur,Kharif,"13,376.00",2131.8
+Tamil Nadu,Vellore,2016 - 2017,Bajra,Kharif,"2,442.00",1186.6
+Tamil Nadu,Vellore,2016 - 2017,Bajra,Rabi,19,1.7
+Tamil Nadu,Vellore,2016 - 2017,Banana,Whole Year,"2,684.00",9966.76
+Tamil Nadu,Vellore,2016 - 2017,Cashewnut,Whole Year,12,0.17
+Tamil Nadu,Vellore,2016 - 2017,Castor seed,Kharif,287,18.19
+Tamil Nadu,Vellore,2016 - 2017,Coriander,Whole Year,60,1.7
+Tamil Nadu,Vellore,2016 - 2017,Cotton(lint),Kharif,"6,021.00",1763.58
+Tamil Nadu,Vellore,2016 - 2017,Cotton(lint),Rabi,89,22.27
+Tamil Nadu,Vellore,2016 - 2017,Dry chillies,Whole Year,"1,311.00",524.62
+Tamil Nadu,Vellore,2016 - 2017,Gram,Rabi,17,1.36
+Tamil Nadu,Vellore,2016 - 2017,Groundnut,Kharif,"31,504.00",12478
+Tamil Nadu,Vellore,2016 - 2017,Groundnut,Rabi,"2,670.00",1368.5
+Tamil Nadu,Vellore,2016 - 2017,Horse-gram,Kharif,113,8.16
+Tamil Nadu,Vellore,2016 - 2017,Horse-gram,Rabi,"4,623.00",334.39
+Tamil Nadu,Vellore,2016 - 2017,Jowar,Kharif,"5,172.00",1154.47
+Tamil Nadu,Vellore,2016 - 2017,Jowar,Rabi,179,10.37
+Tamil Nadu,Vellore,2016 - 2017,Maize,Kharif,"2,330.00",1803.7
+Tamil Nadu,Vellore,2016 - 2017,Maize,Rabi,773,555.22
+Tamil Nadu,Vellore,2016 - 2017,Moong(Green Gram),Kharif,"1,483.00",135.32
+Tamil Nadu,Vellore,2016 - 2017,Moong(Green Gram),Rabi,"1,259.00",51.17
+Tamil Nadu,Vellore,2016 - 2017,Onion,Kharif,34,59.16
+Tamil Nadu,Vellore,2016 - 2017,Onion,Rabi,21,18.53
+Tamil Nadu,Vellore,2016 - 2017,Ragi,Kharif,"1,771.00",602.14
+Tamil Nadu,Vellore,2016 - 2017,Ragi,Rabi,"2,748.00",1714.11
+Tamil Nadu,Vellore,2016 - 2017,Rice,Kharif,"44,570.00",31792.21
+Tamil Nadu,Vellore,2016 - 2017,Sesamum,Kharif,122,8.16
+Tamil Nadu,Vellore,2016 - 2017,Sesamum,Rabi,236,15.13
+Tamil Nadu,Vellore,2016 - 2017,Small millets,Kharif,"2,211.00",302.09
+Tamil Nadu,Vellore,2016 - 2017,Sugarcane,Whole Year,"5,936.00",95508.04
+Tamil Nadu,Vellore,2016 - 2017,Sunflower,Kharif,4,0.51
+Tamil Nadu,Vellore,2016 - 2017,Sunflower,Rabi,2,
+Tamil Nadu,Vellore,2016 - 2017,Sweet potato,Whole Year,5,7.99
+Tamil Nadu,Vellore,2016 - 2017,Tapioca,Whole Year,378,1765.28
+Tamil Nadu,Vellore,2016 - 2017,Turmeric,Whole Year,554,531.42
+Tamil Nadu,Vellore,2016 - 2017,Urad,Kharif,"2,491.00",327.42
+Tamil Nadu,Vellore,2016 - 2017,Urad,Rabi,"1,229.00",75.48
+Tamil Nadu,Vellore,2016 - 2017,Coconut,Whole Year,"20,470.00",49368000
+Tamil Nadu,Vellore,2016 - 2017,Arecanut,Whole Year,6,1.87
+Tamil Nadu,Vellore,2016 - 2017,Potato,Rabi,1,3.23
+Tamil Nadu,Vellore,2016 - 2017,Ginger,Whole Year,1,3.06
+Tamil Nadu,Vellore,2017 - 2018,Arhar/Tur,Kharif,"9,880.00",1929.84
+Tamil Nadu,Vellore,2017 - 2018,Bajra,Kharif,"1,346.00",599.93
+Tamil Nadu,Vellore,2017 - 2018,Bajra,Rabi,6,2.04
+Tamil Nadu,Vellore,2017 - 2018,Banana,Whole Year,"2,904.00",16147.45
+Tamil Nadu,Vellore,2017 - 2018,Cashewnut,Whole Year,15,
+Tamil Nadu,Vellore,2017 - 2018,Castor seed,Kharif,226,14.45
+Tamil Nadu,Vellore,2017 - 2018,Coriander,Whole Year,75,6.46
+Tamil Nadu,Vellore,2017 - 2018,Cotton(lint),Kharif,"6,206.00",3.06
+Tamil Nadu,Vellore,2017 - 2018,Cotton(lint),Rabi,135,
+Tamil Nadu,Vellore,2017 - 2018,Dry chillies,Whole Year,938,325.38
+Tamil Nadu,Vellore,2017 - 2018,Gram,Rabi,5,0.85
+Tamil Nadu,Vellore,2017 - 2018,Groundnut,Kharif,"26,704.00",11576.15
+Tamil Nadu,Vellore,2017 - 2018,Groundnut,Rabi,"3,138.00",1779.56
+Tamil Nadu,Vellore,2017 - 2018,Horse-gram,Kharif,548,79.9
+Tamil Nadu,Vellore,2017 - 2018,Horse-gram,Rabi,"6,968.00",1017.62
+Tamil Nadu,Vellore,2017 - 2018,Jowar,Kharif,"4,648.00",1213.63
+Tamil Nadu,Vellore,2017 - 2018,Jowar,Rabi,177,32.47
+Tamil Nadu,Vellore,2017 - 2018,Maize,Kharif,"2,588.00",4056.03
+Tamil Nadu,Vellore,2017 - 2018,Maize,Rabi,671,763.3
+Tamil Nadu,Vellore,2017 - 2018,Moong(Green Gram),Kharif,"1,191.00",142.12
+Tamil Nadu,Vellore,2017 - 2018,Moong(Green Gram),Rabi,605,40.97
+Tamil Nadu,Vellore,2017 - 2018,Onion,Kharif,10,16.49
+Tamil Nadu,Vellore,2017 - 2018,Onion,Rabi,7,11.05
+Tamil Nadu,Vellore,2017 - 2018,Ragi,Kharif,"2,230.00",931.43
+Tamil Nadu,Vellore,2017 - 2018,Ragi,Rabi,"4,552.00",3144.15
+Tamil Nadu,Vellore,2017 - 2018,Rapeseed &Mustard,Rabi,1,
+Tamil Nadu,Vellore,2017 - 2018,Rice,Autumn,"12,552.00",9030.4
+Tamil Nadu,Vellore,2017 - 2018,Rice,Summer,"23,264.00",19454.12
+Tamil Nadu,Vellore,2017 - 2018,Rice,Winter,"19,122.00",14894.89
+Tamil Nadu,Vellore,2017 - 2018,Sesamum,Kharif,18,1.36
+Tamil Nadu,Vellore,2017 - 2018,Sesamum,Rabi,170,17.68
+Tamil Nadu,Vellore,2017 - 2018,Small millets,Kharif,"1,712.00",305.49
+Tamil Nadu,Vellore,2017 - 2018,Sugarcane,Whole Year,"5,201.00",78691.13
+Tamil Nadu,Vellore,2017 - 2018,Sunflower,Kharif,6,2.04
+Tamil Nadu,Vellore,2017 - 2018,Sunflower,Rabi,1,0.17
+Tamil Nadu,Vellore,2017 - 2018,Tapioca,Whole Year,117,680.68
+Tamil Nadu,Vellore,2017 - 2018,Turmeric,Whole Year,375,327.59
+Tamil Nadu,Vellore,2017 - 2018,Urad,Kharif,"1,981.00",306.85
+Tamil Nadu,Vellore,2017 - 2018,Urad,Rabi,"1,224.00",140.42
+Tamil Nadu,Vellore,2017 - 2018,Other Cereals,Kharif,2,
+Tamil Nadu,Vellore,2017 - 2018,Other Kharif pulses,Kharif,998,112.03
+Tamil Nadu,Vellore,2017 - 2018,Coconut,Whole Year,"20,612.00",46733000
+Tamil Nadu,Vellore,2017 - 2018,Arecanut,Whole Year,4,1.53
+Tamil Nadu,Vellore,2017 - 2018,Ginger,Whole Year,1,3.4
+Tamil Nadu,Vellore,2017 - 2018,Cowpea(Lobia),Kharif,"1,507.00",184.11
+Tamil Nadu,Vellore,2017 - 2018,Cowpea(Lobia),Rabi,135,14.96
+Tamil Nadu,Vellore,2017 - 2018,Other Rabi pulses,Rabi,39,4.42
+Tamil Nadu,Vellore,2018 - 2019,Arhar/Tur,Kharif,"10,226.00",1897.54
+Tamil Nadu,Vellore,2018 - 2019,Bajra,Kharif,"1,911.00",747.83
+Tamil Nadu,Vellore,2018 - 2019,Bajra,Rabi,5,1.7
+Tamil Nadu,Vellore,2018 - 2019,Banana,Whole Year,"3,482.00",21789.58
+Tamil Nadu,Vellore,2018 - 2019,Cashewnut,Whole Year,13,0.51
+Tamil Nadu,Vellore,2018 - 2019,Castor seed,Kharif,200,12.75
+Tamil Nadu,Vellore,2018 - 2019,Coriander,Whole Year,48,3.23
+Tamil Nadu,Vellore,2018 - 2019,Cotton(lint),Kharif,"3,205.00",1072.19
+Tamil Nadu,Vellore,2018 - 2019,Dry chillies,Whole Year,"1,015.00",145.35
+Tamil Nadu,Vellore,2018 - 2019,Gram,Rabi,14,2.21
+Tamil Nadu,Vellore,2018 - 2019,Groundnut,Kharif,"27,755.00",11780.15
+Tamil Nadu,Vellore,2018 - 2019,Groundnut,Rabi,"4,868.00",2478.26
+Tamil Nadu,Vellore,2018 - 2019,Horse-gram,Kharif,5,0.68
+Tamil Nadu,Vellore,2018 - 2019,Horse-gram,Rabi,"8,760.00",1245.08
+Tamil Nadu,Vellore,2018 - 2019,Jowar,Kharif,"4,296.00",1186.94
+Tamil Nadu,Vellore,2018 - 2019,Jowar,Rabi,617,131.41
+Tamil Nadu,Vellore,2018 - 2019,Maize,Kharif,"2,149.00",2775.42
+Tamil Nadu,Vellore,2018 - 2019,Maize,Rabi,925,1100.58
+Tamil Nadu,Vellore,2018 - 2019,Moong(Green Gram),Kharif,"1,293.00",130.39
+Tamil Nadu,Vellore,2018 - 2019,Moong(Green Gram),Rabi,"1,101.00",76.67
+Tamil Nadu,Vellore,2018 - 2019,Onion,Kharif,23,33.66
+Tamil Nadu,Vellore,2018 - 2019,Onion,Rabi,16,15.81
+Tamil Nadu,Vellore,2018 - 2019,Ragi,Kharif,"1,874.00",385.56
+Tamil Nadu,Vellore,2018 - 2019,Ragi,Rabi,"3,647.00",2627.35
+Tamil Nadu,Vellore,2018 - 2019,Rice,Autumn,"12,124.00",9508.61
+Tamil Nadu,Vellore,2018 - 2019,Rice,Summer,"15,517.00",12729.43
+Tamil Nadu,Vellore,2018 - 2019,Rice,Winter,"12,996.00",9505.38
+Tamil Nadu,Vellore,2018 - 2019,Sesamum,Kharif,25,2.04
+Tamil Nadu,Vellore,2018 - 2019,Sesamum,Rabi,575,55.42
+Tamil Nadu,Vellore,2018 - 2019,Small millets,Kharif,"1,722.00",268.26
+Tamil Nadu,Vellore,2018 - 2019,Small millets,Rabi,75,11.56
+Tamil Nadu,Vellore,2018 - 2019,Sugarcane,Whole Year,"5,628.00",95139.99
+Tamil Nadu,Vellore,2018 - 2019,Sunflower,Kharif,1,0.34
+Tamil Nadu,Vellore,2018 - 2019,Sunflower,Rabi,2,0.17
+Tamil Nadu,Vellore,2018 - 2019,Tapioca,Whole Year,57,336.09
+Tamil Nadu,Vellore,2018 - 2019,Turmeric,Whole Year,494,581.23
+Tamil Nadu,Vellore,2018 - 2019,Urad,Kharif,"2,076.00",242.08
+Tamil Nadu,Vellore,2018 - 2019,Urad,Rabi,"2,427.00",250.24
+Tamil Nadu,Vellore,2018 - 2019,Other Cereals,Kharif,1,0.17
+Tamil Nadu,Vellore,2018 - 2019,Other Kharif pulses,Kharif,"1,060.00",95.88
+Tamil Nadu,Vellore,2018 - 2019,Coconut,Whole Year,"20,653.00",47073000
+Tamil Nadu,Vellore,2018 - 2019,Arecanut,Whole Year,6,2.04
+Tamil Nadu,Vellore,2018 - 2019,Ginger,Whole Year,1,3.23
+Tamil Nadu,Vellore,2018 - 2019,Cowpea(Lobia),Kharif,"1,542.00",206.72
+Tamil Nadu,Vellore,2018 - 2019,Cowpea(Lobia),Rabi,385,55.76
+Tamil Nadu,Vellore,2018 - 2019,Other Rabi pulses,Rabi,60,5.44
+Tamil Nadu,Vellore,2019 - 2020,Arhar/Tur,Kharif,"9,855.00",1872.04
+Tamil Nadu,Vellore,2019 - 2020,Arhar/Tur,Rabi,73,10.37
+Tamil Nadu,Vellore,2019 - 2020,Bajra,Kharif,"1,241.00",655.01
+Tamil Nadu,Vellore,2019 - 2020,Bajra,Rabi,59,25.67
+Tamil Nadu,Vellore,2019 - 2020,Banana,Whole Year,"3,045.00",19202.01
+Tamil Nadu,Vellore,2019 - 2020,Cashewnut,Whole Year,16,0.85
+Tamil Nadu,Vellore,2019 - 2020,Castor seed,Kharif,29,1.87
+Tamil Nadu,Vellore,2019 - 2020,Coriander,Whole Year,178,14.96
+Tamil Nadu,Vellore,2019 - 2020,Cotton(lint),Kharif,"5,062.00",2429.81
+Tamil Nadu,Vellore,2019 - 2020,Dry chillies,Whole Year,"1,860.00",284.58
+Tamil Nadu,Vellore,2019 - 2020,Groundnut,Kharif,"30,463.00",13977.06
+Tamil Nadu,Vellore,2019 - 2020,Groundnut,Rabi,"5,615.00",3015.8
+Tamil Nadu,Vellore,2019 - 2020,Horse-gram,Kharif,115,15.81
+Tamil Nadu,Vellore,2019 - 2020,Horse-gram,Rabi,"10,336.00",1485.29
+Tamil Nadu,Vellore,2019 - 2020,Jowar,Kharif,"5,516.00",1343.85
+Tamil Nadu,Vellore,2019 - 2020,Jowar,Rabi,"1,031.00",195.33
+Tamil Nadu,Vellore,2019 - 2020,Maize,Kharif,"1,076.00",1633.19
+Tamil Nadu,Vellore,2019 - 2020,Maize,Rabi,791,903.21
+Tamil Nadu,Vellore,2019 - 2020,Moong(Green Gram),Kharif,"1,235.00",126.99
+Tamil Nadu,Vellore,2019 - 2020,Moong(Green Gram),Rabi,"1,251.00",90.27
+Tamil Nadu,Vellore,2019 - 2020,Onion,Kharif,23,35.53
+Tamil Nadu,Vellore,2019 - 2020,Onion,Rabi,21,25.16
+Tamil Nadu,Vellore,2019 - 2020,Ragi,Kharif,"2,093.00",795.77
+Tamil Nadu,Vellore,2019 - 2020,Ragi,Rabi,"4,540.00",3218.78
+Tamil Nadu,Vellore,2019 - 2020,Rice,Autumn,"4,971.00",3831.12
+Tamil Nadu,Vellore,2019 - 2020,Rice,Summer,"26,397.00",20800.69
+Tamil Nadu,Vellore,2019 - 2020,Rice,Winter,"14,201.00",10152.57
+Tamil Nadu,Vellore,2019 - 2020,Sesamum,Kharif,96,9.01
+Tamil Nadu,Vellore,2019 - 2020,Sesamum,Rabi,692,85.68
+Tamil Nadu,Vellore,2019 - 2020,Small millets,Kharif,751,121.21
+Tamil Nadu,Vellore,2019 - 2020,Sugarcane,Whole Year,"3,369.00",50718.99
+Tamil Nadu,Vellore,2019 - 2020,Sunflower,Kharif,5,0.85
+Tamil Nadu,Vellore,2019 - 2020,Sweet potato,Whole Year,10,41.82
+Tamil Nadu,Vellore,2019 - 2020,Tapioca,Whole Year,168,1076.1
+Tamil Nadu,Vellore,2019 - 2020,Turmeric,Whole Year,411,558.45
+Tamil Nadu,Vellore,2019 - 2020,Urad,Kharif,"2,316.00",387.09
+Tamil Nadu,Vellore,2019 - 2020,Urad,Rabi,"2,241.00",295.8
+Tamil Nadu,Vellore,2019 - 2020,Other Kharif pulses,Kharif,449,67.32
+Tamil Nadu,Vellore,2019 - 2020,Coconut,Whole Year,"8,114.00",18938000
+Tamil Nadu,Vellore,2019 - 2020,Tobacco,Whole Year,1,0.17
+Tamil Nadu,Vellore,2019 - 2020,Arecanut,Whole Year,6,2.04
+Tamil Nadu,Vellore,2019 - 2020,Ginger,Whole Year,6,17
+Tamil Nadu,Vellore,2019 - 2020,Cowpea(Lobia),Kharif,"1,857.00",247.35
+Tamil Nadu,Vellore,2019 - 2020,Cowpea(Lobia),Rabi,326,38.76
+Tamil Nadu,Vellore,2019 - 2020,Other Rabi pulses,Rabi,4,0.68
+Tamil Nadu,Vellore,2020 - 2021,Arhar/Tur,Kharif,"3,828.00",583.27
+Tamil Nadu,Vellore,2020 - 2021,Bajra,Kharif,362,225.59
+Tamil Nadu,Vellore,2020 - 2021,Bajra,Rabi,1,0.34
+Tamil Nadu,Vellore,2020 - 2021,Banana,Whole Year,"1,581.00",13176.02
+Tamil Nadu,Vellore,2020 - 2021,Cashewnut,Whole Year,3,0.17
+Tamil Nadu,Vellore,2020 - 2021,Castor seed,Kharif,15,0.85
+Tamil Nadu,Vellore,2020 - 2021,Coriander,Whole Year,33,1.02
+Tamil Nadu,Vellore,2020 - 2021,Cotton(lint),Kharif,19,10.03
+Tamil Nadu,Vellore,2020 - 2021,Dry chillies,Whole Year,636,135.66
+Tamil Nadu,Vellore,2020 - 2021,Groundnut,Kharif,"14,583.00",6734.72
+Tamil Nadu,Vellore,2020 - 2021,Groundnut,Rabi,617,338.64
+Tamil Nadu,Vellore,2020 - 2021,Horse-gram,Rabi,"2,643.00",423.47
+Tamil Nadu,Vellore,2020 - 2021,Jowar,Kharif,"2,703.00",624.92
+Tamil Nadu,Vellore,2020 - 2021,Jowar,Rabi,371,60.86
+Tamil Nadu,Vellore,2020 - 2021,Maize,Kharif,212,261.12
+Tamil Nadu,Vellore,2020 - 2021,Maize,Rabi,164,147.22
+Tamil Nadu,Vellore,2020 - 2021,Moong(Green Gram),Kharif,532,28.22
+Tamil Nadu,Vellore,2020 - 2021,Moong(Green Gram),Rabi,2,0.17
+Tamil Nadu,Vellore,2020 - 2021,Onion,Kharif,1,1.87
+Tamil Nadu,Vellore,2020 - 2021,Onion,Rabi,12,11.73
+Tamil Nadu,Vellore,2020 - 2021,Ragi,Rabi,"1,059.00",802.57
+Tamil Nadu,Vellore,2020 - 2021,Rice,Autumn,"1,311.00",971.21
+Tamil Nadu,Vellore,2020 - 2021,Rice,Summer,"4,953.00",3811.4
+Tamil Nadu,Vellore,2020 - 2021,Rice,Winter,"1,957.00",1303.05
+Tamil Nadu,Vellore,2020 - 2021,Sesamum,Kharif,4,0.34
+Tamil Nadu,Vellore,2020 - 2021,Sesamum,Rabi,16,1.87
+Tamil Nadu,Vellore,2020 - 2021,Small millets,Kharif,774,103.7
+Tamil Nadu,Vellore,2020 - 2021,Sugarcane,Whole Year,"1,136.00",19929.1
+Tamil Nadu,Vellore,2020 - 2021,Tapioca,Whole Year,10,72.25
+Tamil Nadu,Vellore,2020 - 2021,Turmeric,Whole Year,172,137.53
+Tamil Nadu,Vellore,2020 - 2021,Urad,Kharif,893,115.26
+Tamil Nadu,Vellore,2020 - 2021,Urad,Rabi,379,33.32
+Tamil Nadu,Vellore,2020 - 2021,Other Kharif pulses,Kharif,677,67.32
+Tamil Nadu,Vellore,2020 - 2021,Coconut,Whole Year,"7,295.00",19023000
+Tamil Nadu,Vellore,2020 - 2021,Tobacco,Whole Year,1,0.34
+Tamil Nadu,Vellore,2020 - 2021,Cowpea(Lobia),Kharif,725,103.7
+Tamil Nadu,Vellore,2020 - 2021,Cowpea(Lobia),Rabi,5,0.51
+Tamil Nadu,Vellore,2020 - 2021,Other Rabi pulses,Rabi,1,0.17
+Tamil Nadu,Vellore,2021 - 2022,Arhar/Tur,Kharif,"4,108.00",500.99
+Tamil Nadu,Vellore,2021 - 2022,Arhar/Tur,Rabi,6,0.68
+Tamil Nadu,Vellore,2021 - 2022,Bajra,Kharif,335,152.66
+Tamil Nadu,Vellore,2021 - 2022,Banana,Whole Year,"1,752.00",7199.67
+Tamil Nadu,Vellore,2021 - 2022,Cashewnut,Whole Year,2,0.17
+Tamil Nadu,Vellore,2021 - 2022,Castor seed,Kharif,14,0.85
+Tamil Nadu,Vellore,2021 - 2022,Coriander,Whole Year,13,0.68
+Tamil Nadu,Vellore,2021 - 2022,Cotton(lint),Kharif,16,8.67
+Tamil Nadu,Vellore,2021 - 2022,Cotton(lint),Rabi,10,4.08
+Tamil Nadu,Vellore,2021 - 2022,Dry chillies,Whole Year,602,50.83
+Tamil Nadu,Vellore,2021 - 2022,Groundnut,Kharif,"14,240.00",6450.31
+Tamil Nadu,Vellore,2021 - 2022,Groundnut,Rabi,348,230.69
+Tamil Nadu,Vellore,2021 - 2022,Horse-gram,Rabi,"1,950.00",261.63
+Tamil Nadu,Vellore,2021 - 2022,Jowar,Kharif,"2,425.00",970.36
+Tamil Nadu,Vellore,2021 - 2022,Maize,Kharif,160,218.96
+Tamil Nadu,Vellore,2021 - 2022,Maize,Rabi,228,234.94
+Tamil Nadu,Vellore,2021 - 2022,Moong(Green Gram),Kharif,673,78.2
+Tamil Nadu,Vellore,2021 - 2022,Moong(Green Gram),Rabi,7,0.34
+Tamil Nadu,Vellore,2021 - 2022,Onion,Kharif,1,0.85
+Tamil Nadu,Vellore,2021 - 2022,Onion,Rabi,5,5.61
+Tamil Nadu,Vellore,2021 - 2022,Ragi,Kharif,2,1.02
+Tamil Nadu,Vellore,2021 - 2022,Ragi,Rabi,"1,041.00",776.05
+Tamil Nadu,Vellore,2021 - 2022,Rice,Autumn,"2,179.00",1512.83
+Tamil Nadu,Vellore,2021 - 2022,Rice,Summer,"5,260.00",3570.85
+Tamil Nadu,Vellore,2021 - 2022,Rice,Winter,"2,238.00",1260.55
+Tamil Nadu,Vellore,2021 - 2022,Sesamum,Kharif,2,0.17
+Tamil Nadu,Vellore,2021 - 2022,Sesamum,Rabi,12,1.02
+Tamil Nadu,Vellore,2021 - 2022,Small millets,Kharif,888,118.66
+Tamil Nadu,Vellore,2021 - 2022,Sugarcane,Whole Year,"1,097.00",20243.26
+Tamil Nadu,Vellore,2021 - 2022,Sunflower,Kharif,2,0.51
+Tamil Nadu,Vellore,2021 - 2022,Sweet potato,Whole Year,1,2.72
+Tamil Nadu,Vellore,2021 - 2022,Tapioca,Whole Year,13,70.72
+Tamil Nadu,Vellore,2021 - 2022,Turmeric,Whole Year,195,171.7
+Tamil Nadu,Vellore,2021 - 2022,Urad,Kharif,837,93.67
+Tamil Nadu,Vellore,2021 - 2022,Urad,Rabi,806,86.87
+Tamil Nadu,Vellore,2021 - 2022,Other Kharif pulses,Kharif,996,99.11
+Tamil Nadu,Vellore,2021 - 2022,Coconut,Whole Year,"7,051.00",16099000
+Tamil Nadu,Vellore,2021 - 2022,Black pepper,Whole Year,7,0.17
+Tamil Nadu,Vellore,2021 - 2022,Cowpea(Lobia),Kharif,"1,004.00",134.47
+Tamil Nadu,Vellore,2022 - 2023,Arhar/Tur,Kharif,"3,554.00",627.47
+Tamil Nadu,Vellore,2022 - 2023,Bajra,Kharif,245,152.66
+Tamil Nadu,Vellore,2022 - 2023,Banana,Whole Year,"1,679.00",13058.38
+Tamil Nadu,Vellore,2022 - 2023,Castor seed,Kharif,24,1.19
+Tamil Nadu,Vellore,2022 - 2023,Coriander,Whole Year,33,2.21
+Tamil Nadu,Vellore,2022 - 2023,Cotton(lint),Kharif,46,24.82
+Tamil Nadu,Vellore,2022 - 2023,Cotton(lint),Rabi,4,1.19
+Tamil Nadu,Vellore,2022 - 2023,Dry chillies,Whole Year,812,390
+Tamil Nadu,Vellore,2022 - 2023,Groundnut,Kharif,"14,944.00","40,821.00"
+Tamil Nadu,Vellore,2022 - 2023,Groundnut,Rabi,517,"1,806.00"
+Tamil Nadu,Vellore,2022 - 2023,Horse-gram,Rabi,"2,545.00","2,006.00"
+Tamil Nadu,Vellore,2022 - 2023,Jowar,Kharif,"2,653.00","3,283.00"
+Tamil Nadu,Vellore,2022 - 2023,Maize,Kharif,251,"1,952.00"
+Tamil Nadu,Vellore,2022 - 2023,Maize,Rabi,198,"1,218.00"
+Tamil Nadu,Vellore,2022 - 2023,Moong(Green Gram),Kharif,691,411
+Tamil Nadu,Vellore,2022 - 2023,Moong(Green Gram),Rabi,4,1
+Tamil Nadu,Vellore,2022 - 2023,Onion,Kharif,1,10
+Tamil Nadu,Vellore,2022 - 2023,Onion,Rabi,1,8
+Tamil Nadu,Vellore,2022 - 2023,Ragi,Kharif,3,7
+Tamil Nadu,Vellore,2022 - 2023,Ragi,Rabi,"1,129.00","5,232.00"
+Tamil Nadu,Vellore,2022 - 2023,Rice,Autumn,"2,461.00","9,472.00"
+Tamil Nadu,Vellore,2022 - 2023,Rice,Summer,"4,657.00","18,511.00"
+Tamil Nadu,Vellore,2022 - 2023,Rice,Winter,"2,640.00","8,670.00"
+Tamil Nadu,Vellore,2022 - 2023,Sesamum,Kharif,5,2
+Tamil Nadu,Vellore,2022 - 2023,Sesamum,Rabi,14,7
+Tamil Nadu,Vellore,2022 - 2023,Small millets,Kharif,"1,091.00","1,048.00"
+Tamil Nadu,Vellore,2022 - 2023,Sugarcane,Whole Year,"1,293.00","1,48,427.00"
+Tamil Nadu,Vellore,2022 - 2023,Sunflower,Rabi,2,2
+Tamil Nadu,Vellore,2022 - 2023,Sweet potato,Whole Year,4,
+Tamil Nadu,Vellore,2022 - 2023,Tapioca,Whole Year,9,338
+Tamil Nadu,Vellore,2022 - 2023,Turmeric,Whole Year,202,"1,113.00"
+Tamil Nadu,Vellore,2022 - 2023,Urad,Kharif,"1,177.00",807
+Tamil Nadu,Vellore,2022 - 2023,Urad,Rabi,"1,229.00",805
+Tamil Nadu,Vellore,2022 - 2023,Other Kharif pulses,Kharif,954,594
+Tamil Nadu,Vellore,2022 - 2023,Coconut,Whole Year,"7,645.00","9,66,00,000.00"
+Tamil Nadu,Vellore,2022 - 2023,Ginger,Whole Year,3,72
+Tamil Nadu,Vellore,2022 - 2023,Cowpea(Lobia),Kharif,"1,004.00",804
